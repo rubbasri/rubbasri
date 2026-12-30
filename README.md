@@ -1,134 +1,252 @@
 
+<!-- =====================================================
+     RUBBASRI — NEON PIXEL CITY PROFILE
+     GRAPHIC & MULTIMEDIA SOFTWARE STUDENT
+====================================================== -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B18,35:312E81,70:7C3AED,100:06B6D4&text=RUBBASRI&fontSize=70&fontColor=FFFFFF&fontAlignY=40&desc=CREATIVITY%20HAS%20NO%20LIMITS.&descSize=17&descAlignY=60&animation=fadeIn" width="100%"/>
-
-# THINK BEYOND. CREATE WITHOUT LIMITS.
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=16&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Graphic+%26+Multimedia+Software+Student;Graphic+Designer;Creative+Developer;Always+Creating+Something+New" />
+<img src="./assets/neon-city-profile.png" width="100%" alt="Rubbasri futuristic neon pixel city portfolio"/>
 
 <br/>
 
-`DESIGN` &nbsp; `DEVELOP` &nbsp; `CREATE` &nbsp; `INNOVATE`
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=1000&color=E879F9&center=true&vCenter=true&width=650&lines=DESIGN.+CREATE.+DEVELOP.;WELCOME+TO+MY+DIGITAL+WORLD.;CREATIVITY+BEYOND+LIMITS." />
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20CREATING-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LOCATION-UTM%20MALAYSIA-06B6D4?style=for-the-badge"/>
 
 </div>
 
 ---
 
-# 01 — ABOUT THE CREATOR
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Hey! I'm **Rubbasri** 👋
+## `> about_me.exe`
 
-A Graphic & Multimedia Software student at Universiti Teknologi Malaysia (UTM), with a background in Games Design and Development.
+### Hey, I'm Rubbasri! ♡
 
-I'm passionate about the intersection of creativity and technology. From designing visual identities and digital content to exploring programming and interactive experiences, I enjoy turning ideas into something meaningful.
+A Graphic & Multimedia Software student at UTM with a background in Games Design and Development.
 
-**CURRENTLY EXPLORING:**
+I love combining creativity, visual storytelling and technology to create meaningful digital experiences.
 
-- 🎨 Graphic Design & Visual Communication
-- 🖥️ UI/UX & Interface Design
-- 🎮 Game Development
-- 💻 Software Development
-- ✨ Creative Multimedia & Digital Experiences
+**CURRENTLY:**
+- 🎓 Studying Graphic & Multimedia Software
+- 🎨 Graphic Designer
+- 💻 Exploring software development
+- 🎮 Interested in game development
+- ✨ Creating and experimenting
+
+</td>
+<td width="50%" valign="top">
+
+## `> my_identity.log`
+
+```yaml
+name: Rubbasri
+username: rubbasri
+
+education:
+  university: UTM
+  field: Graphic & Multimedia Software
+
+roles:
+  - Graphic Designer
+  - Student
+  - Digital Creator
+
+interests:
+  - UI/UX Design
+  - Multimedia
+  - Game Development
+  - Creative Computing
+
+motto: "Create without limits."
+```
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 02 — THE CREATIVE LAB
+## `> skills_and_abilities.exe`
 
-### DESIGN / VISUAL COMMUNICATION
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=ps,ai,ae,figma,blender"/>
-</p>
+### 🎨 DESIGN & CREATIVE
 
-Graphic design · Digital artwork · Branding · UI/UX · Video editing
+<img src="https://skillicons.dev/icons?i=ps,ai,ae,figma,blender" />
 
-### DEVELOPMENT / TECHNOLOGY
+| Skill | Focus |
+|---|---|
+| Graphic Design | Visual communication |
+| UI/UX | Interface design |
+| Digital Art | Creative visuals |
+| Multimedia | Video editing |
+| Branding | Visual identity |
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,cs,python,java,unity,mysql,html,css,git,github"/>
-</p>
+</td>
+<td width="50%" valign="top">
 
-Programming · Game development · Database design · Software development
+### 💻 DEVELOPMENT & TECH
+
+<img src="https://skillicons.dev/icons?i=cpp,cs,python,java,unity,mysql,html,css,git,github" />
+
+| Technology | Application |
+|---|---|
+| C++ / C# | Programming |
+| Python | Development |
+| Unity | Game development |
+| MySQL | Database |
+| GitHub | Version control |
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 03 — EXPERIMENTS & PROJECTS
+## `> projects/`
 
-### [01] BLAZEBOUND
+*Loading creative experiments...*
+
+<table>
+<tr>
+<td width="20%" align="center">
+<h2>🎮</h2>
+</td>
+<td width="80%">
+
+### BLAZEBOUND
+
 `GAME DEVELOPMENT`
 
-A 2D pixel platformer featuring movement mechanics, enemies, obstacles and collectible BlazeShards.
+A 2D pixel platformer featuring character movement, enemies, obstacles and collectible BlazeShards.
 
-**STACK:** Unity / C# / Pixel Art
+**TECH:** Unity · C# · Pixel Art
 
-### [02] MEMORY PUZZLE
-`INTERACTIVE MEDIA`
+</td>
+</tr>
+<tr>
+<td align="center">
+<h2>🧩</h2>
+</td>
+<td>
 
-An interactive memory game developed to explore gameplay logic and programming.
+### MEMORY PUZZLE
 
-**STACK:** Python / Pygame
+`INTERACTIVE GAME`
 
-### [03] LIBRARY SEAT RESERVATION
-`DATABASE SYSTEMS`
+An interactive memory-based game developed using Python and Pygame.
 
-A database project designed around library seat reservation management.
+**TECH:** Python · Pygame
 
-**STACK:** MySQL / Database Design
+</td>
+</tr>
+<tr>
+<td align="center">
+<h2>📚</h2>
+</td>
+<td>
 
-### [04] CREATIVE DESIGN COLLECTION
-`VISUAL DESIGN`
+### LIBRARY SEAT RESERVATION
 
-A collection of graphic design, digital artwork, posters and multimedia experiments.
+`DATABASE SYSTEM`
 
-**STACK:** Adobe / Canva / Figma
+A database management project focused on organising library seat reservations.
+
+**TECH:** MySQL · Database Design
+
+</td>
+</tr>
+<tr>
+<td align="center">
+<h2>🎨</h2>
+</td>
+<td>
+
+### CREATIVE DESIGN COLLECTION
+
+`GRAPHIC DESIGN`
+
+A collection of graphic designs, posters, digital artwork and multimedia explorations.
+
+**TOOLS:** Adobe · Canva · Figma
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 04 — RESEARCH & INTERESTS
+<table>
+<tr>
+<td width="40%" valign="top">
 
-| FIELD | INTEREST |
-|---|---|
-| UI/UX | Human-centred digital experiences |
-| Multimedia | Interactive media |
-| Computing | Creative programming |
-| Game Design | Interactive storytelling |
-| Visual Design | Digital communication |
+## `> interests.dat`
+
+- 🎮 Game Development
+- 🎨 Graphic Design
+- 🖥️ UI/UX Design
+- 🎬 Multimedia Technology
+- 🧠 Human-Computer Interaction
+- 💡 Creative Computing
+
+</td>
+<td width="60%" valign="top">
+
+## `> currently_learning.log`
+
+- Improving programming skills.
+- Exploring creative software.
+- Developing interactive experiences.
+- Building better digital interfaces.
+- Experimenting with visual design.
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 05 — GITHUB CONTROL CENTRE
+## `> github_stats.sh`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rubbasri&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=06B6D4"/>
+<img src="https://github-readme-stats.vercel.app/api?username=rubbasri&show_icons=true&theme=tokyonight&bg_color=0B0820&title_color=E879F9&icon_color=22D3EE&text_color=E5E7EB&border_color=8B5CF6&hide_border=false" width="100%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rubbasri&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA"/>
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rubbasri&bg_color=0D1117&color=A78BFA&line=06B6D4&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rubbasri&layout=compact&theme=tokyonight&bg_color=0B0820&title_color=E879F9&text_color=E5E7EB&border_color=8B5CF6" width="100%"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rubbasri&bg_color=0B0820&color=E879F9&line=22D3EE&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
 ---
 
-# 06 — THE JOURNEY
-
-🎓 Diploma in Games Design and Development
-
-🎓 Graphic & Multimedia Software undergraduate student
-
-🚀 Continuously exploring, learning and creating.
-
----
-
 <div align="center">
 
-## THE WORLD IS MY CANVAS.
+## `> final_message.txt`
 
-### THE CODE IS MY MEDIUM.
+### "Designing experiences.
+### Developing ideas.
+### Creating an impact."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:06B6D4,50:7C3AED,100:080B18&section=footer&text=CREATE%20WITHOUT%20LIMITS.&fontSize=23&fontColor=FFFFFF"/>
+<br/>
 
-**RUBBASRI · 2026**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:0B0820,40:312E81,75:7C3AED,100:06B6D4&section=footer&text=CREATE%20.%20DESIGN%20.%20DEVELOP%20.&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+
+**RUBBASRI © 2026**
+
+`END OF TRANSMISSION_`
 
 </div>
