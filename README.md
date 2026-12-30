@@ -1,8 +1,7 @@
 
 <!-- =====================================================
-     RUBBASRI | DIGITAL CREATIVE UNIVERSE
-     GITHUB PROFILE README
-     NO IMAGE UPLOADS / NO EXTERNAL IMAGE DEPENDENCIES
+     RUBBASRI — PERSONAL CREATIVE PORTFOLIO
+     NEON CITY / FUTURISTIC EDITION
 ====================================================== -->
 
 <div align="center">
@@ -11,23 +10,25 @@
 
 ### GRAPHIC & MULTIMEDIA SOFTWARE STUDENT
 
-`GRAPHIC DESIGNER` · `CREATIVE DEVELOPER` · `DIGITAL CREATOR`
+**GRAPHIC DESIGNER · CREATIVE DEVELOPER · DIGITAL CREATOR**
+
+<img src="./F78E2524-6C6A-4002-AC2E-31231194C416.png" width="210" alt="Rubbasri's profile portrait"/>
 
 <br/>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+### THINK BEYOND THE PIXELS.
 
-# THINK DIFFERENT.
-# DESIGN FEARLESSLY.
-# CREATE LIMITLESSLY.
+### CREATE BEYOND THE LIMITS.
+
+`DESIGN` ✦ `DEVELOP` ✦ `EXPLORE` ✦ `INNOVATE`
+
+<br/>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 **WELCOME TO MY DIGITAL UNIVERSE.**
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-`01 / ABOUT`　 `02 / SKILLS`　 `03 / PROJECTS`　 `04 / INTERESTS`
-
-<br/>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 </div>
 
@@ -35,93 +36,133 @@
 
 <div align="center">
 
-## ◈ 01 — THE PERSON BEHIND THE PIXELS ◈
+## 01 — THE CREATOR
 
-### Hello, World! I'm Rubbasri. 👋
+### Hello, World! I'm Rubbasri. ♡
 
 </div>
 
 I'm a **Graphic & Multimedia Software student at Universiti Teknologi Malaysia (UTM)** with a background in Games Design and Development.
 
-I'm passionate about bringing creativity and technology together. From graphic design and visual storytelling to programming and interactive experiences, I enjoy exploring different ways to turn ideas into reality.
+I'm passionate about the intersection of creativity and technology. I enjoy transforming ideas into visual experiences, experimenting with digital design and exploring the possibilities of software development.
 
-I believe creativity doesn't have boundaries, and technology gives us another way to express it.
+I believe that creativity is more than making something look beautiful — it's about communicating ideas, solving problems and creating experiences.
 
 ### A little about me
 
-| | |
+| CATEGORY | DETAILS |
 |:---|:---|
 | 🎓 Education | Graphic & Multimedia Software |
 | 🏛️ University | Universiti Teknologi Malaysia |
-| 🎨 Creative side | Graphic Designer |
-| 💻 Technical side | Software Development |
+| 🎨 Creative identity | Graphic Designer |
+| 💻 Technical interests | Software Development |
 | 🎮 Passion | Game Development |
-| ✨ Mindset | Learn, Create, Innovate |
+| ✨ Personal motto | Create without limits |
 
-> "The world is my canvas. Technology is my playground."
+> *"Every pixel has a purpose. Every idea has potential."*
 
 ---
 
 <div align="center">
 
-## ◈ 02 — THE CREATIVE LAB ◈
+## 02 — THE CREATIVE LAB
 
 *Two different worlds. One creative mind.*
 
 </div>
 
-### 🎨 THE DESIGN STUDIO
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`VISUALS / CREATIVITY / EXPRESSION`
+### ✧ THE DESIGN STUDIO
 
-| Creative Skills | Focus |
-|:---|:---|
-| Graphic Design | Visual communication |
-| UI/UX Design | User interface and experience |
-| Digital Art | Creative visual concepts |
-| Branding | Visual identity |
-| Poster Design | Layout and composition |
-| Multimedia | Video editing and digital content |
+**VISUALS / CREATIVITY**
 
-**CREATIVE TOOLS**
+My creative side revolves around visual communication and digital experiences.
 
-`ADOBE PHOTOSHOP` `ADOBE ILLUSTRATOR` `AFTER EFFECTS`
+- Graphic Design
+- UI/UX Design
+- Digital Illustration
+- Poster & Layout Design
+- Branding & Visual Identity
+- Video Editing
+- Multimedia Design
 
-`CANVA` `FIGMA` `BLENDER` `ASEPRITE`
+**TOOLS**
 
----
+`Photoshop`
 
-### 💻 THE DEVELOPMENT LAB
+`Illustrator`
 
-`CODE / LOGIC / INNOVATION`
+`After Effects`
 
-**PROGRAMMING LANGUAGES**
+`Canva`
 
-`C++` `C#` `PYTHON` `JAVA`
+`Figma`
 
-**DEVELOPMENT TECHNOLOGIES**
+`Blender`
 
-`UNITY` `PYGAME` `MYSQL` `HTML` `CSS`
+`Aseprite`
 
-**DEVELOPMENT TOOLS**
+</td>
+<td width="50%" valign="top">
 
-`GIT` `GITHUB` `VISUAL STUDIO` `VS CODE`
+### ✧ THE DEVELOPMENT LAB
+
+**CODE / TECHNOLOGY**
+
+Exploring the technical side of creativity through programming and interactive development.
+
+- Programming
+- Game Development
+- Database Design
+- Software Development
+- Interactive Experiences
+- Creative Computing
+
+**TECHNOLOGIES**
+
+`C++`
+
+`C#`
+
+`Python`
+
+`Java`
+
+`Unity`
+
+`Pygame`
+
+`MySQL`
+
+`HTML / CSS`
+
+`Git / GitHub`
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-## ◈ 03 — SELECTED PROJECTS ◈
+## 03 — SELECTED PROJECTS
 
-*Ideas transformed into digital experiences.*
+### FROM CONCEPT TO CREATION.
+
+*Every project is another opportunity to experiment, learn and create.*
 
 </div>
 
 <table>
 <tr>
-<td width="15%" align="center">
+<td width="13%" align="center">
 
-### 🎮
+# 🎮
+
 **01**
 
 </td>
@@ -129,7 +170,7 @@ I believe creativity doesn't have boundaries, and technology gives us another wa
 
 ### BLAZEBOUND
 
-`GAME DEVELOPMENT` `PIXEL ART`
+`GAME DEVELOPMENT` · `PIXEL ART`
 
 A 2D pixel platformer featuring character movement, enemies, environmental obstacles and collectible BlazeShards.
 
@@ -140,7 +181,8 @@ A 2D pixel platformer featuring character movement, enemies, environmental obsta
 <tr>
 <td align="center">
 
-### 🧩
+# 🧩
+
 **02**
 
 </td>
@@ -148,9 +190,9 @@ A 2D pixel platformer featuring character movement, enemies, environmental obsta
 
 ### MEMORY PUZZLE
 
-`INTERACTIVE GAME DEVELOPMENT`
+`INTERACTIVE DEVELOPMENT`
 
-An interactive memory-based game developed to explore programming logic and gameplay mechanics.
+An interactive memory-based game developed to explore programming logic, gameplay mechanics and player interaction.
 
 **TECH STACK:** Python · Pygame
 
@@ -159,7 +201,8 @@ An interactive memory-based game developed to explore programming logic and game
 <tr>
 <td align="center">
 
-### 📚
+# 📚
+
 **03**
 
 </td>
@@ -169,7 +212,7 @@ An interactive memory-based game developed to explore programming logic and game
 
 `DATABASE DEVELOPMENT`
 
-A database management project focused on organising library seat reservations.
+A database management project focused on organising library seat reservations and improving the reservation process.
 
 **TECH STACK:** MySQL · Database Design
 
@@ -178,7 +221,8 @@ A database management project focused on organising library seat reservations.
 <tr>
 <td align="center">
 
-### 🎨
+# 🎨
+
 **04**
 
 </td>
@@ -186,9 +230,9 @@ A database management project focused on organising library seat reservations.
 
 ### CREATIVE DESIGN COLLECTION
 
-`GRAPHIC DESIGN` `MULTIMEDIA`
+`GRAPHIC DESIGN` · `MULTIMEDIA`
 
-A collection of graphic designs, posters, digital artwork and multimedia explorations.
+A collection of visual explorations, posters, digital artwork and multimedia creations.
 
 **TOOLS:** Adobe · Canva · Figma
 
@@ -200,9 +244,9 @@ A collection of graphic designs, posters, digital artwork and multimedia explora
 
 <div align="center">
 
-## ◈ 04 — BEYOND THE CODE ◈
+## 04 — BEYOND THE CODE
 
-*Things that inspire me to keep creating.*
+### THINGS THAT INSPIRE ME.
 
 </div>
 
@@ -210,7 +254,7 @@ A collection of graphic designs, posters, digital artwork and multimedia explora
 |:---|:---|
 | 🎮 Game Development | Interactive gameplay and digital worlds |
 | 🎨 Graphic Design | Visual storytelling and creative direction |
-| 🖥️ UI/UX Design | Meaningful digital experiences |
+| 🖥️ UI/UX Design | Human-centred digital experiences |
 | 🌐 Multimedia | Interactive and immersive media |
 | 🧠 Human-Computer Interaction | Understanding user experiences |
 | 💡 Creative Computing | Combining art and programming |
@@ -219,7 +263,9 @@ A collection of graphic designs, posters, digital artwork and multimedia explora
 
 <div align="center">
 
-## ◈ 05 — THE LEARNING JOURNEY ◈
+## 05 — THE JOURNEY
+
+### LEARNING. EVOLVING. CREATING.
 
 </div>
 
@@ -228,72 +274,72 @@ A collection of graphic designs, posters, digital artwork and multimedia explora
 - Diploma in Games Design and Development.
 - Currently pursuing Graphic & Multimedia Software at UTM.
 
-**CURRENT GOALS**
+**WHAT I'M WORKING TOWARDS**
 
-- Expand my programming knowledge.
-- Improve my graphic design skills.
-- Explore advanced multimedia technologies.
-- Build creative and interactive projects.
-- Develop a strong portfolio of work.
+- Expanding my programming knowledge.
+- Improving my graphic design abilities.
+- Exploring advanced multimedia technologies.
+- Developing creative and interactive projects.
+- Building a portfolio that represents both my design and technical skills.
 
 ---
 
 <div align="center">
 
-## ◈ 06 — GITHUB CONTROL CENTRE ◈
+## 06 — MY DIGITAL FOOTPRINT
 
-### MY DIGITAL FOOTPRINT
+### GITHUB / CONTROL CENTRE
+
+<br/>
+
+<a href="https://github.com/rubbasri?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/rubbasri?tab=followers">
+<img src="https://img.shields.io/badge/FOLLOW%20MY%20JOURNEY-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
 
 </div>
 
-**WHAT I'M WORKING TOWARDS**
+### My GitHub activity
 
-```text
-╔══════════════════════════════════════════╗
-║             RUBBASRI.exe                 ║
-╠══════════════════════════════════════════╣
-║                                          ║
-║  STATUS       : LEARNING & CREATING      ║
-║  SPECIALITY   : DESIGN + TECHNOLOGY      ║
-║  ENVIRONMENT  : MULTIMEDIA               ║
-║  MINDSET      : ALWAYS EVOLVING          ║
-║                                          ║
-║  NEXT MISSION : CREATE SOMETHING GREAT   ║
-║                                          ║
-╚══════════════════════════════════════════╝
-```
-
-### MY GITHUB
-
-[![GitHub Profile](https://img.shields.io/badge/GITHUB-rubbasri-181717?style=for-the-badge&logo=github)](https://github.com/rubbasri)
-
-[Explore my repositories](https://github.com/rubbasri?tab=repositories)
+GitHub automatically displays your contribution calendar below your profile README. As I continue developing projects and contributing code, this space will reflect my progress.
 
 ---
 
 <div align="center">
 
-## ◈ 07 — END OF TRANSMISSION ◈
+## 07 — END OF TRANSMISSION
 
 <br/>
 
 # CREATE.
+
 # DESIGN.
+
 # DEVELOP.
+
 # REPEAT.
 
 <br/>
 
-`THANK YOU FOR VISITING MY DIGITAL UNIVERSE.`
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### THE WORLD IS MY CANVAS.
+
+### THE CODE IS MY MEDIUM.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+**THANK YOU FOR VISITING MY DIGITAL UNIVERSE.**
 
 <br/>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+`RUBBASRI © 2026`
 
-**RUBBASRI © 2026**
-
-`SYSTEM STATUS: CREATIVITY UNLIMITED.`
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+`SYSTEM STATUS: ALWAYS CREATING...`
 
 </div>
